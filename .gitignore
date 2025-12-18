@@ -1,0 +1,164 @@
+# ============================================
+# SENSITIVE CONFIGURATION FILES (DO NOT COMMIT!)
+# ============================================
+# Local configuration with credentials
+Config.local.yml
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# Certificates and Keys
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+
+# Credentials and Secrets
+credentials.json
+secrets.json
+auth.json
+*.secret
+
+# ============================================
+# LOGS AND RUNTIME FILES
+# ============================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+AuthController.log
+elasticsearch.log.log
+LibLog.log
+main.log
+server.log
+SQLMapperLog.log
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ============================================
+# DEPENDENCY DIRECTORIES
+# ============================================
+node_modules/
+jspm_packages/
+
+# ============================================
+# BUILD OUTPUTS
+# ============================================
+# Built application directory (babel transpiled from src/)
+app/
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+
+# ============================================
+# TESTING
+# ============================================
+coverage/
+.nyc_output/
+*.lcov
+
+# ============================================
+# IDE AND EDITOR FILES
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+.project
+.classpath
+.settings/
+
+# ============================================
+# OS FILES
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ============================================
+# DATABASE FILES
+# ============================================
+*.sqlite
+*.sqlite3
+*.db
+dump.rdb
+
+# ============================================
+# UPLOADS AND TEMPORARY FILES
+# ============================================
+# User uploaded content
+uploads/**/*
+!uploads/.gitkeep
+!uploads/2021/.gitkeep
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# ============================================
+# DOCKER
+# ============================================
+.dockerignore
+docker-compose.override.yml
+docker-compose.local.yml
+
+# ============================================
+# PACKAGE MANAGER
+# ============================================
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Lock files (uncomment if you don't want to commit them)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# ============================================
+# BACKUP FILES
+# ============================================
+*.backup
+*.bak
+*.old
+*-backup.*
+*-backup.yml
+
+# ============================================
+# PROJECT SPECIFIC
+# ============================================
+# PDF generation temporary directory
+wkhtmltopdf/build/
+
+# MyBatis mapper temp files
+resourceMap/*.tmp
